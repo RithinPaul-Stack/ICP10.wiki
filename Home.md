@@ -5,3 +5,13 @@ Buffer Reader is used along with Input Stream to get the response from the HTTP 
 We are using Action Intents to open the URL in browser.
 
 Permission are given for internet access. So, customer can easily do API calls.
+
+![](https://github.com/RithinPaul-Stack/ICP10/blob/main/ICP10%20Screen%20Shots/1.jpeg?raw=true)
+
+![](https://github.com/RithinPaul-Stack/ICP10/blob/main/ICP10%20Screen%20Shots/2.jpeg?raw=true)
+
+![](https://github.com/RithinPaul-Stack/ICP10/blob/main/ICP10%20Screen%20Shots/3.jpeg?raw=true)
+
+![](https://github.com/RithinPaul-Stack/ICP10/blob/main/ICP10%20Screen%20Shots/4.jpeg?raw=true)
+
+![](https://github.com/RithinPaul-Stack/ICP10/blob/main/ICP10%20Screen%20Shots/5.jpeg?raw=true)

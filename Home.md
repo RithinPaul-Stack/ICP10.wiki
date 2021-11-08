@@ -7,6 +7,7 @@ email: rkp4b@umsystem.edu
 Partner name: Sri Harsha Tipparaju
 ID:16314182
 Email: htnfb@umsystem.edu
+Partner Source code link: https://github.com/UMKC-APL-WebMobileProgramming/ICP10-tipparaju2010
 
 We are using HTTP client for service calls or API calls.
 Buffer Reader is used along with Input Stream to get the response from the HTTP client.
@@ -27,4 +28,4 @@ Permission are given for internet access. So, customer can easily do API calls.
 
 Source Code link: https://github.com/UMKC-APL-WebMobileProgramming/ICP10-RithinPaul-Stack
 
-Video Report:
+Video Report:https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=0629215a-6559-4dea-8bbf-adda007a29f7

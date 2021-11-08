@@ -1,5 +1,13 @@
 Welcome to the ICP10 wiki!
 
+Name: Rithin Paul Reddy Kalluru
+ID: 16306257
+email: rkp4b@umsystem.edu
+
+Partner name: Sri Harsha Tipparaju
+ID:16314182
+Email: htnfb@umsystem.edu
+
 We are using HTTP client for service calls or API calls.
 Buffer Reader is used along with Input Stream to get the response from the HTTP client.
 We are using Action Intents to open the URL in browser.
